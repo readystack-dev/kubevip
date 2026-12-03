@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "kubevip",
-  "image": "readystack/kubevip:v1.3.2-CE-ubuntu24.04-r1",
+  "image": "readystack/kubevip:v1.3.2-CE-ubuntu24.04-r2",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/kube-vip/kube-vip",
@@ -10,8 +10,8 @@
     "builder_image": "golang:1.27.4-bookworm",
     "go_module_root": "github.com/kube-vip/kube-vip",
     "go_version_required": "1.27.2",
-    "source_date_epoch": 1795200741,
-    "source_date_epoch_provenance": "the time release v1.3.2-CE-ubuntu24.04-r1 was cut (2026-11-20T18:52:21Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit af00db1f742b, dated 2026-11-20T12:18:48Z (source.commit_epoch).",
+    "source_date_epoch": 1796190758,
+    "source_date_epoch_provenance": "the time release v1.3.2-CE-ubuntu24.04-r2 was cut (2026-12-02T05:52:38Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit af00db1f742b, dated 2026-11-20T12:18:48Z (source.commit_epoch).",
     "build_env": {
       "CGO_ENABLED": "0",
       "GOOS": "linux",
