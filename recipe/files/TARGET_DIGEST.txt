@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:0ba3b9525757e7e693ec9c24ecd59868e50588a257de6c03244fc451a54dc50d
-config_digest=sha256:2daeaa5dc5c82588de3ab4510144a84bbcd701c286c9b3af3a7852a229c602ab
-tag=readystack/kubevip:v1.3.2-CE-ubuntu24.04-r3
+image_manifest_digest=sha256:faeee65ed2900995f7089f35a8996caaabcab721859e68e3b01cf5c289246d84
+config_digest=sha256:673106705a66b1c1b25d1704a68dca285508fc25e2898c1f52eab3eb48d82e93
+tag=readystack/kubevip:v1.3.2-CE-ubuntu24.04-r4
 probe_port=80
 probe_path=/
 probe_timeout=180

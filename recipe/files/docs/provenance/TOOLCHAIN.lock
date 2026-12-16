@@ -23,12 +23,12 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1568,
+  "chain_id": 1634,
   "dep_bumps": [
     {
       "module": "golang.org/x/net",
-      "to": "v0.62.0",
-      "why": "GO-2026-6860, GO-2026-6866: golang.org/x/net v0.60.0 -> 0.62.0"
+      "to": "v0.64.0",
+      "why": "verdict: golang.org/x/net None -> v0.64.0 (was v0.62.0)"
     }
   ],
   "expected_residuals": [],
@@ -44,7 +44,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -71,9 +71,9 @@
     "go_version_required": "1.27.2",
     "ref": "v1.3.2",
     "repo": "https://github.com/kube-vip/kube-vip",
-    "source_date_epoch": 1796837111,
+    "source_date_epoch": 1797396527,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.3.2-CE-ubuntu24.04-r3 was cut (2026-12-09T17:25:11Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit af00db1f742b, dated 2026-11-20T12:18:48Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v1.3.2-CE-ubuntu24.04-r4 was cut (2026-12-16T04:48:47Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit af00db1f742b, dated 2026-11-20T12:18:48Z (source.commit_epoch)."
   },
   "version": "v1.3.2"
 }
