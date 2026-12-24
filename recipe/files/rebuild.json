@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797396527,
-    "tree_hash": "sha256:268673f237f0eda1097aa8d0a08528b89c1ef4c229165ab3480525db7d234cbb"
+    "source_date_epoch": 1798106705,
+    "tree_hash": "sha256:bf63902b7b01bb77b69885d2f5248a040bfc5db8ea674fbb7abaa485eacde956"
   },
   "probe": {
     "oneshot": {
@@ -34,8 +34,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:673106705a66b1c1b25d1704a68dca285508fc25e2898c1f52eab3eb48d82e93",
-    "image_manifest_digest": "sha256:faeee65ed2900995f7089f35a8996caaabcab721859e68e3b01cf5c289246d84",
-    "name": "docker.io/readystack/kubevip:v1.3.2-CE-ubuntu24.04-r4"
+    "config_digest": "sha256:b13fc139d72b33a6084c602b577926e1ad8d0101c49c70ce683a15b6b4e7a63b",
+    "image_manifest_digest": "sha256:2710a368e625faf9998d62067220d1df20827e7a06826ba76bf8acd1f9bce9ae",
+    "name": "docker.io/readystack/kubevip:v1.3.2-CE-ubuntu24.04-r5"
   }
 }

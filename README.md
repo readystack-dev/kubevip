@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fkubevip-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/kubevip) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/kubevip)](https://hub.docker.com/r/readystack/kubevip) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/kubevip) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fkubevip-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/kubevip) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/kubevip)](https://hub.docker.com/r/readystack/kubevip)
 
 # kube-vip: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/kubevip:v1.3.2-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/kubevip:v1.3.2-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v1.3.2-CE-ubuntu24.04-r4](https://github.com/readystack-dev/kubevip/releases/tag/v1.3.2-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/kubevip:v1.3.2-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/kubevip/tags), manifest digest `sha256:faeee65ed2900995f7089f35a8996caaabcab721859e68e3b01cf5c289246d84`
+- Release: [v1.3.2-CE-ubuntu24.04-r5](https://github.com/readystack-dev/kubevip/releases/tag/v1.3.2-CE-ubuntu24.04-r5)
+- Image: [`docker.io/readystack/kubevip:v1.3.2-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/kubevip/tags), manifest digest `sha256:587f2499c696b47d665eefec7813ea025295ff76dd38de120c910bb1b4a8fe7f`
 - Product page: https://readystack.dev/products/kubevip
-- Source and build recipe: https://readystack.dev/products/kubevip/recipe
-- Build trail: https://readystack.dev/products/kubevip/trail/v1.3.2-CE-ubuntu24.04-r4
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=kubevip
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A team runs Kubernetes on its own servers with several control-pl
 
 From the upstream project's own description: https://github.com/kube-vip/kube-vip, https://kube-vip.io/.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-16 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 7 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`kubevip`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-16; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/kubevip.
-
 kube-vip is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [v1.3.2-CE-ubuntu24.04-r4 release](https://github.com/readystack-dev/kubevip/releases/tag/v1.3.2-CE-ubuntu24.04-r4): `ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r4.tar.gz` (444.9 MB), SHA-256 `6679a710a849b301077209f4057f277aa36ebcc8c09ec81002553650753b8821`.
+From the [v1.3.2-CE-ubuntu24.04-r5 release](https://github.com/readystack-dev/kubevip/releases/tag/v1.3.2-CE-ubuntu24.04-r5): `ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r5.tar.gz` (444.9 MB), SHA-256 `08aba1e663d4a9a61a0cdc29f3cfb0081d94339a2101241fedf54a502f5cfefa`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r4.rebuild.json.sigstore ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r4.rebuild.json
+  --bundle ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r5.rebuild.json.sigstore ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r5.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r4.tar.gz
-cd v1.3.2-CE-ubuntu24.04-r4
+tar -xpzf ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r5.tar.gz
+cd v1.3.2-CE-ubuntu24.04-r5
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r4.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-kubevip-v1.3.2-CE-ubuntu24.04-r5.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
